@@ -1,4 +1,3 @@
-Recipe Recommender
-This project was done entirely by me
-Francu Teodor Matei
-https://github.com/Angery-Stoman/DPA-HW1
+Recipe Recommender. 
+This project was done entirely by Francu Teodor Matei. 
+Link to repo: https://github.com/Angery-Stoman/DPA-HW1
