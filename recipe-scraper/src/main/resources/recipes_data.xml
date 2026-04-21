@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<appData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="recipes_schema.xsd">
+    <recipes>
+        <recipe>
+            <title>Creamy pumpkin pasta</title>
+            <cuisines>Asian, Italian</cuisines>
+            <difficulties>Beginner</difficulties>
+        </recipe>
+        <recipe>
+            <title>Sausage, mustard &amp; apple hash</title>
+            <cuisines>French, Indian</cuisines>
+            <difficulties>Beginner</difficulties>
+        </recipe>
+        <recipe>
+            <title>Mushroom stroganoff</title>
+            <cuisines>Mexican, Asian</cuisines>
+            <difficulties>Intermediate</difficulties>
+        </recipe>
+        <recipe>
+            <title>App onlyButternut squash &amp; white bean tagliatelle. This is a premium piece of content available to subscribed users.</title>
+            <cuisines>Italian, Asian</cuisines>
+            <difficulties>Advanced</difficulties>
+        </recipe>
+        <recipe>
+            <title>Beetroot &amp; feta pasta</title>
+            <cuisines>Asian, Italian</cuisines>
+            <difficulties>Advanced</difficulties>
+        </recipe>
+        <recipe>
+            <title>Pork &amp; apple burgers</title>
+            <cuisines>Asian, French</cuisines>
+            <difficulties>Beginner</difficulties>
+        </recipe>
+        <recipe>
+            <title>Mushroom soup</title>
+            <cuisines>Mediterranean, Mexican</cuisines>
+            <difficulties>Advanced</difficulties>
+        </recipe>
+        <recipe>
+            <title>Squash &amp; halloumi flatbreads with sweet chilli beetroot jam</title>
+            <cuisines>Italian, French</cuisines>
+            <difficulties>Beginner</difficulties>
+        </recipe>
+        <recipe>
+            <title>Simple squash risotto</title>
+            <cuisines>Indian, Mediterranean</cuisines>
+            <difficulties>Intermediate</difficulties>
+        </recipe>
+        <recipe>
+            <title>App onlyCreamy beans. This is a premium piece of content available to subscribed users.</title>
+            <cuisines>Italian, Mediterranean</cuisines>
+            <difficulties>Advanced</difficulties>
+        </recipe>
+        <recipe>
+            <title>Slow cooker spiced root &amp; lentil casserole</title>
+            <cuisines>Mediterranean, French</cuisines>
+            <difficulties>Advanced</difficulties>
+        </recipe>
+        <recipe>
+            <title>Squash &amp; spinach fusilli with pecans</title>
+            <cuisines>Mediterranean, French</cuisines>
+            <difficulties>Beginner</difficulties>
+        </recipe>
+        <recipe>
+            <title>Easy vegetable curry</title>
+            <cuisines>Mediterranean, Italian</cuisines>
+            <difficulties>Advanced</difficulties>
+        </recipe>
+        <recipe>
+            <title>Sausage &amp; butternut squash shells</title>
+            <cuisines>Asian, Italian</cuisines>
+            <difficulties>Beginner</difficulties>
+        </recipe>
+        <recipe>
+            <title>Autumn vegetable soup with cheesy toasts</title>
+            <cuisines>Mexican, Indian</cuisines>
+            <difficulties>Intermediate</difficulties>
+        </recipe>
+        <recipe>
+            <title>Mushroom &amp; sausage pasta</title>
+            <cuisines>French, Asian</cuisines>
+            <difficulties>Beginner</difficulties>
+        </recipe>
+        <recipe>
+            <title>Creamy pumpkin &amp; lentil soup</title>
+            <cuisines>Mediterranean, Italian</cuisines>
+            <difficulties>Intermediate</difficulties>
+        </recipe>
+        <recipe>
+            <title>Curried parsnip soup</title>
+            <cuisines>Mediterranean, French</cuisines>
+            <difficulties>Beginner</difficulties>
+        </recipe>
+        <recipe>
+            <title>Red onion gravy</title>
+            <cuisines>Indian, Italian</cuisines>
+            <difficulties>Beginner</difficulties>
+        </recipe>
+        <recipe>
+            <title>Butternut squash pilaf</title>
+            <cuisines>French, Mexican</cuisines>
+            <difficulties>Intermediate</difficulties>
+        </recipe>
+    </recipes>
+    <user>
+        <name>John</name>
+        <surname>Doe</surname>
+        <cookingSkillLevel>Intermediate</cookingSkillLevel>
+        <preferredCuisine>Italian</preferredCuisine>
+    </user>
+</appData>
