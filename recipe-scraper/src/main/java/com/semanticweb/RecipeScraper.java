@@ -21,7 +21,6 @@ import org.w3c.dom.Document;
 
 public class RecipeScraper {
 
-    // Using your exact absolute path!
     private static final String XML_FILE_PATH = "C:\\Users\\matei\\OneDrive\\Documente\\GitHub\\DPA-HW1\\recipe-scraper\\src\\main\\resources\\recipes_data.xml";
 
     public static void main(String[] args) {
@@ -36,7 +35,6 @@ public class RecipeScraper {
             Document xmlDoc = docBuilder.newDocument();
             
             org.w3c.dom.Element rootElement = xmlDoc.createElement("appData");
-            // Link to the XSD schema we made earlier!
             rootElement.setAttribute("xmlns:xsi", "http://www.w3.org/2001/XMLSchema-instance");
             rootElement.setAttribute("xsi:noNamespaceSchemaLocation", "recipes_schema.xsd");
             xmlDoc.appendChild(rootElement);
@@ -71,7 +69,7 @@ public class RecipeScraper {
                 cuisinesElement.appendChild(xmlDoc.createTextNode(cuisineList.get(0) + ", " + cuisineList.get(1)));
                 recipe.appendChild(cuisinesElement);
 
-                // --- THIS IS THE UPDATED PART: Add exactly 1 Random Difficulty ---
+                //I added just one difficulty is that ok?
                 int randomDiffIndex = random.nextInt(difficulties.length);
                 org.w3c.dom.Element diffsElement = xmlDoc.createElement("difficulties");
                 diffsElement.appendChild(xmlDoc.createTextNode(difficulties[randomDiffIndex]));
@@ -80,15 +78,15 @@ public class RecipeScraper {
                 count++;
             }
 
-            // Create the initial User Element
+            //creating initial user
             org.w3c.dom.Element userElement = xmlDoc.createElement("user");
             
             org.w3c.dom.Element nameElement = xmlDoc.createElement("name");
-            nameElement.appendChild(xmlDoc.createTextNode("John"));
+            nameElement.appendChild(xmlDoc.createTextNode("Mario"));
             userElement.appendChild(nameElement);
             
             org.w3c.dom.Element surnameElement = xmlDoc.createElement("surname");
-            surnameElement.appendChild(xmlDoc.createTextNode("Doe"));
+            surnameElement.appendChild(xmlDoc.createTextNode("Luigi"));
             userElement.appendChild(surnameElement);
             
             org.w3c.dom.Element skillElement = xmlDoc.createElement("cookingSkillLevel");
@@ -101,7 +99,7 @@ public class RecipeScraper {
 
             rootElement.appendChild(userElement);
 
-            // Write the content into the XML file at your specific path
+            //writing into xml
             TransformerFactory transformerFactory = TransformerFactory.newInstance();
             Transformer transformer = transformerFactory.newTransformer();
             transformer.setOutputProperty(OutputKeys.INDENT, "yes");
